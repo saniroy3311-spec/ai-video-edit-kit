@@ -1,0 +1,11 @@
+# Optional HEAVY extras (torch). Installed into a SEPARATE venv: .venv-ml
+# so they can never break the core .venv (they pin their own torch / ctranslate2 versions).
+#   whisperx      -> exact word alignment (wav2vec2) + speaker diarization (pyannote, needs HF_TOKEN)
+#   pyannote      -> "who speaks when" when everyone is on ONE mixed audio track
+# Only needed for: one mixed track with 2+ speakers, or when you need word times tighter than Whisper's.
+# Versions = the set that worked on 2026-12-12 (CPU build of torch).
+--extra-index-url https://download.pytorch.org/whl/cpu
+whisperx==3.8.6
+torch==2.8.0
+torchaudio==2.8.0
+pyannote-audio==4.2.0

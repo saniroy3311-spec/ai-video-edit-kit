@@ -1,0 +1,12 @@
+{
+  "_description": "Calm, professional 16:9 talking-head / YouTube polish. Subtle moves, warm grade.",
+  "width": 1920,
+  "height": 1080,
+  "grade_preset": "Teal Shadows, Warm Skin",
+  "cut_max_gap": 0.35,
+  "punch_in_scale": 1.08,
+  "push_in_per_second": 0.004,
+  "caption_max_words": 4,
+  "music_db_under_voice": -24,
+  "master_lufs": -14
+}

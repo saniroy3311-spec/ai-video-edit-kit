@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="435" viewBox="0 0 760 435" role="img" aria-label="selftest: 15 of 15 checks pass">
+<rect width="760" height="435" rx="14" fill="#FFFFFF" stroke="#DAD5CB"/>
+<circle cx="22" cy="22" r="5" fill="#FF5F57"/>
+<circle cx="38" cy="22" r="5" fill="#FEBC2E"/>
+<circle cx="54" cy="22" r="5" fill="#28C840"/>
+<text x="24" y="58" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#5E6470">$ python tools/selftest.py</text>
+<text x="24" y="86" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  transcript</text>
+<text x="24" y="107" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  retake cue found</text>
+<text x="24" y="128" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  repeated phrase found</text>
+<text x="24" y="149" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  long pause found</text>
+<text x="24" y="170" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  recording hole found   at 12.67 s (true 12.66)</text>
+<text x="24" y="191" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  clipping found         at 15.11 s (true 15.11)</text>
+<text x="24" y="212" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  question found</text>
+<text x="24" y="233" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  no fake repeats in transcript</text>
+<text x="24" y="254" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  report.html written</text>
+<text x="24" y="275" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  bleed removed / speakers right</text>
+<text x="24" y="296" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  question -> other speaker's answer</text>
+<text x="24" y="317" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  mid-word cut FAILS</text>
+<text x="24" y="338" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  cut in a pause PASSES</text>
+<text x="24" y="359" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  QA rejects an unmixed clip</text>
+<text x="24" y="380" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="13.5" fill="#16181D"><tspan fill="#16A34A" font-weight="700">[PASS]</tspan>  QA loudness = independent meter (-24.4 LUFS)</text>
+<text x="24" y="417" font-family="Cascadia Code, SFMono-Regular, Consolas, Menlo, monospace" font-size="14.5" font-weight="700" fill="#16A34A">SELFTEST PASS: 15/15 checks</text>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+
+  "font_sans": "Inter-Bold",
+  "font_sans_regular": "Inter",
+  "font_serif": "Georgia Italic",
+  "color_bg": "#14110F",
+  "color_text": "#FFFFFF",
+  "color_accent": "#E11D48",
+  "color_soft": "#F3E9DC",
+  "color_warm": "#C08A5B",
+
+  "grade_preset": "Teal Shadows, Warm Skin",
+  "grade_overrides": { "saturation": 108, "vibrance": 10 },
+  "vignette": 0.25,
+
+  "cut_max_gap": 0.30,
+  "cut_pad_in": 0.06,
+  "cut_pad_out": 0.14,
+  "punch_in_scale": 1.12,
+  "push_in_per_second": 0.006,
+
+  "broll_blur": 60,
+  "broll_bg_brightness": -35,
+  "transition_frames": 8,
+
+  "caption_max_words": 4,
+  "caption_max_chars": 24,
+  "caption_font": "Inter",
+  "caption_size": 0.045,
+  "caption_margin": 0.07,
+
+  "music_db_under_voice": -24,
+  "music_db_open": -14,
+  "voice_target_lufs": -14,
+  "sfx_db": -6,
+  "master_lufs": -14,
+
+  "whisper_model": "small",
+  "tts_voice": "en-US-GuyNeural",
+  "tts_rate": "+0%",
+
+  "export_crf": 18,
+  "preview_scale": 0.5
+}

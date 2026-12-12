@@ -1,0 +1,59 @@
+{
+ "_how": "Copy this folder to brands/<your_brand>/, fill it in, put logo + fonts next to it. Every engine and every Stage 6-7 decision reads this file; nothing brand-specific is hard-coded.",
+ "name": "Brand Name",
+ "short_name": "BRAND",
+ "website": "",
+ "audience": "who watches (age, country, what they want)",
+ "voice": "3-5 words: e.g. warm, expert, calm, never salesy",
+ "colors": {
+  "primary": "#1F2937",
+  "secondary": "#F5F0E6",
+  "accent": "#D97706",
+  "background": "#FFFFFF",
+  "text": "#111111",
+  "text_on_dark": "#FFFFFF"
+ },
+ "fonts": {
+  "heading": {"family": "Lora", "file": "fonts/Lora-Bold.ttf", "weight": 700},
+  "body": {"family": "Inter", "file": "fonts/Inter-Regular.ttf", "weight": 400},
+  "caption": {"family": "Plus Jakarta Sans", "file": "fonts/PlusJakartaSans-ExtraBold.ttf", "weight": 800},
+  "label": {"family": "Montserrat", "file": "fonts/Montserrat-Bold.ttf", "weight": 700, "uppercase": true, "tracking_px": 3}
+ },
+ "logo": {
+  "file": "logo.png",
+  "corner": "top_right",
+  "width_pct": 9,
+  "opacity": 0.9,
+  "show_on": ["full", "trailer"],
+  "hide_on": ["cold_open", "shorts_first_3s"]
+ },
+ "captions": {
+  "style": "clean_two_line",
+  "max_lines": 2,
+  "max_chars_per_line": 32,
+  "size_px_1080p": 44,
+  "color": "#FFFFFF",
+  "highlight": "#FFD84D",
+  "shade": "soft",
+  "position": "lower_third",
+  "keep_out_of": ["faces", "platform_ui_9x16"]
+ },
+ "cards": {
+  "style": "editorial",
+  "corner_radius_px": 10,
+  "hold_s": [2.5, 4.0],
+  "land_on_spoken_word_ms": 150,
+  "never_cover_the_speaker": true
+ },
+ "intro": {"type": "cold_open_hook_then_title", "title_s": 3, "music_sting": false},
+ "outro": {"type": "end_card", "cta": "Subscribe for more", "duration_s": 6},
+ "music": {"bed_db_under_speech": -20, "sfx_db_under_words": 12, "sources": "licensed / CC0 / original only; save the license"},
+ "editorial_rules": [
+  "first names only on screen for minors",
+  "no medical / legal claims unless the speaker is qualified",
+  "disclose AI-generated voice or realistic synthetic footage"
+ ],
+ "export": {"resolution": "1920x1080", "fps": 30, "lufs": -14, "true_peak_dbtp": -1.0,
+            "shorts": {"resolution": "1080x1920", "max_s": 60}},
+ "references": ["references/styles/STYLE_LIBRARY.md#pick-one"]
+}

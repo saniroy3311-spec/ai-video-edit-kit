@@ -1,0 +1,115 @@
+{
+ "_how": "A made-up demo brand (Northlight Studio) showing a filled-in brand.json. Copy brands/_template for your own.",
+ "name": "Northlight Studio",
+ "short_name": "NLS",
+ "website": "https://example.com",
+ "audience": "curious adults who like clear, calm explainers about science and everyday life",
+ "voice": "clear, warm, curious, never hype",
+ "colors": {
+  "primary": "#14213D",
+  "secondary": "#F4F1EA",
+  "accent": "#FCA311",
+  "background": "#F4F1EA",
+  "text": "#14213D",
+  "text_on_dark": "#FFFFFF"
+ },
+ "fonts": {
+  "heading": {
+   "family": "Fraunces",
+   "file": "",
+   "weight": 700,
+   "google": true
+  },
+  "body": {
+   "family": "Inter",
+   "file": "",
+   "weight": 400,
+   "google": true
+  },
+  "caption": {
+   "family": "Plus Jakarta Sans",
+   "file": "",
+   "weight": 800,
+   "google": true
+  },
+  "label": {
+   "family": "Space Grotesk",
+   "file": "",
+   "weight": 700,
+   "uppercase": true,
+   "tracking_px": 2,
+   "google": true
+  }
+ },
+ "logo": {
+  "file": "logo.svg",
+  "corner": "top_right",
+  "width_pct": 9,
+  "opacity": 0.9,
+  "show_on": [
+   "full",
+   "trailer"
+  ],
+  "hide_on": [
+   "cold_open",
+   "shorts_first_3s"
+  ]
+ },
+ "captions": {
+  "style": "clean_two_line",
+  "max_lines": 2,
+  "max_chars_per_line": 32,
+  "size_px_1080p": 44,
+  "color": "#FFFFFF",
+  "highlight": "#FCA311",
+  "shade": "soft",
+  "position": "lower_third",
+  "keep_out_of": [
+   "faces",
+   "platform_ui_9x16"
+  ]
+ },
+ "cards": {
+  "style": "editorial",
+  "corner_radius_px": 10,
+  "hold_s": [
+   2.5,
+   4.0
+  ],
+  "land_on_spoken_word_ms": 150,
+  "never_cover_the_speaker": true
+ },
+ "intro": {
+  "type": "cold_open_hook_then_title",
+  "title_s": 3,
+  "music_sting": false
+ },
+ "outro": {
+  "type": "end_card",
+  "cta": "Follow Northlight for one clear idea a week",
+  "duration_s": 6
+ },
+ "music": {
+  "bed_db_under_speech": -20,
+  "sfx_db_under_words": 12,
+  "sources": "licensed / CC0 / original only; save the license"
+ },
+ "editorial_rules": [
+  "cite the source on screen for every number",
+  "no medical / legal advice; say 'general information'",
+  "disclose AI-generated voice or realistic synthetic footage"
+ ],
+ "export": {
+  "resolution": "1920x1080",
+  "fps": 30,
+  "lufs": -14,
+  "true_peak_dbtp": -1.0,
+  "shorts": {
+   "resolution": "1080x1920",
+   "max_s": 60
+  }
+ },
+ "references": [
+  "references/STYLES.md#editorial-explainer"
+ ]
+}

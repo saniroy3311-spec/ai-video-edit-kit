@@ -1,0 +1,13 @@
+# Core: everything the "understand the video" stage and the QA tools need.
+# CPU only. No torch. Safe on an 8 GB laptop.
+faster-whisper>=1.1,<2        # speech to text with word times (ctranslate2 + Silero VAD built in)
+huggingface_hub>=0.24         # model downloads (setup/download_models.py)
+mediapipe>=0.10.14            # face landmarks + blendshapes (eyes closed, yawn, look-away)
+opencv-python>=4.9            # frames, blur, motion, YuNet face model
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+librosa>=0.10
+pyloudnorm>=0.1               # LUFS checks
+noisereduce>=3.0              # light noise cleanup
+scenedetect>=0.6.4            # camera / shot change detection

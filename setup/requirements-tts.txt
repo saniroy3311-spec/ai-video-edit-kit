@@ -1,0 +1,5 @@
+# Optional: offline AI voice (text to speech) for narration, trailers, temp VO.
+# Installed into the same .venv as the core. Models go in models/tts/ (setup/download_models.py --tts).
+kokoro-onnx>=0.4              # Kokoro 82M, natural English voices, ONNX on CPU
+soundfile>=0.12
+piper-tts>=1.2                # Piper: small, fast, many languages

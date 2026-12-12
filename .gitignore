@@ -1,0 +1,38 @@
+# environments
+.venv/
+.venv-ml/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+*.local.json
+.claude/settings.local.json
+
+# downloaded models (setup/download_models.py fetches them)
+models/*
+!models/README.md
+
+# media and generated files (never in git)
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.webm
+*.m4v
+*.avi
+*.mxf
+*.part
+logs/
+work/
+# projects hold client media, transcripts and KEEP/CUT words: never in git
+projects/*
+!projects/README.md
+out/
+renders/
+.openfilm/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

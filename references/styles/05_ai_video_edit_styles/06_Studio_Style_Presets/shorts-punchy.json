@@ -1,0 +1,15 @@
+{
+  "_description": "Vertical 9:16 high-energy preset for Shorts/Reels/TikTok: tight cuts, big captions, strong punch-ins.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "cut_max_gap": 0.20,
+  "punch_in_scale": 1.18,
+  "push_in_per_second": 0.01,
+  "caption_max_words": 3,
+  "caption_size": 0.06,
+  "caption_margin": 0.18,
+  "music_db_under_voice": -22,
+  "music_db_open": -10,
+  "master_lufs": -14
+}

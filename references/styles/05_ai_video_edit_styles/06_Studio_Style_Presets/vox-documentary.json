@@ -1,0 +1,16 @@
+{
+  "_description": "Vox / Johnny Harris investigative look. Derived from vox_indian_quant_edit_prompt.md. Layers over config/house_style.json.",
+  "color_bg": "#0D1117",
+  "color_text": "#FFFFFF",
+  "color_accent": "#FFE600",
+  "color_soft": "#F4EFE6",
+  "font_sans": "ArchivoBlack-Regular",
+  "grade_preset": "Faded Print",
+  "vignette": 0.3,
+  "cut_max_gap": 0.30,
+  "punch_in_scale": 1.10,
+  "caption_max_words": 4,
+  "music_db_under_voice": -16,
+  "sfx_db": -6,
+  "master_lufs": -14
+}

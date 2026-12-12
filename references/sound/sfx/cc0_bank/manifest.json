@@ -1,0 +1,234 @@
+{
+ "paper_tear_a": {
+  "page": "https://freesound.org/people/mattfinarelli/sounds/652982/",
+  "cc0": true,
+  "title": "Freesound - Paper Tear by mattfinarelli",
+  "status": "ok",
+  "file": "paper_tear_a.mp3",
+  "preview": "https://cdn.freesound.org/previews/652/652982_7566729-hq.mp3"
+ },
+ "paper_tear_b": {
+  "page": "https://freesound.org/people/neverak/sounds/708608/",
+  "cc0": true,
+  "title": "Freesound - Paper Ripping - Normal Slow Fast - Stereo 48kHz 24bit - OWI by neverak",
+  "status": "ok",
+  "file": "paper_tear_b.mp3",
+  "preview": "https://cdn.freesound.org/previews/708/708608_14786457-hq.mp3"
+ },
+ "paper_tear_c": {
+  "page": "https://freesound.org/people/keweldog/sounds/181773/",
+  "cc0": true,
+  "title": "Freesound - tearing paper4.wav by keweldog",
+  "status": "ok",
+  "file": "paper_tear_c.mp3",
+  "preview": "https://cdn.freesound.org/previews/181/181773_3153523-hq.mp3"
+ },
+ "pen_scratch": {
+  "page": "https://freesound.org/people/ListenTonyBoy/sounds/326961/",
+  "cc0": true,
+  "title": "Freesound - PEN SIGNATURE SIGNING 2.wav by ListenTonyBoy",
+  "status": "ok",
+  "file": "pen_scratch.mp3",
+  "preview": "https://cdn.freesound.org/previews/326/326961_5600514-hq.mp3"
+ },
+ "marker_squeak": {
+  "page": "https://freesound.org/people/newagesoup/sounds/335955/",
+  "cc0": true,
+  "title": "Freesound - marker-whiteboard-squeak02 by newagesoup",
+  "status": "ok",
+  "file": "marker_squeak.mp3",
+  "preview": "https://cdn.freesound.org/previews/335/335955_4067257-hq.mp3"
+ },
+ "typewriter_short": {
+  "page": "https://freesound.org/people/fellwell5/sounds/170546/",
+  "cc0": true,
+  "title": "Freesound - Shortest Sound Typewriter by fellwell5",
+  "status": "ok",
+  "file": "typewriter_short.mp3",
+  "preview": "https://cdn.freesound.org/previews/170/170546_3125076-hq.mp3"
+ },
+ "typewriter_key": {
+  "page": "https://freesound.org/people/yottasounds/sounds/380138/",
+  "cc0": true,
+  "title": "Freesound - Typewriter - single key - type 1.wav by yottasounds",
+  "status": "ok",
+  "file": "typewriter_key.mp3",
+  "preview": "https://cdn.freesound.org/previews/380/380138_3249786-hq.mp3"
+ },
+ "shutter_burst": {
+  "page": "https://freesound.org/people/TSP-Talk/sounds/720702/",
+  "cc0": true,
+  "title": "Freesound - Leica_M11_Shutter_burst_dry_sound_96kHz_32bit-float by TSP-Talk",
+  "status": "ok",
+  "file": "shutter_burst.mp3",
+  "preview": "https://cdn.freesound.org/previews/720/720702_14079354-hq.mp3"
+ },
+ "whoosh_deep1": {
+  "page": "https://freesound.org/people/Kinoton/sounds/351256/",
+  "cc0": true,
+  "title": "Freesound - Deep Whoosh #1 by Kinoton",
+  "status": "ok",
+  "file": "whoosh_deep1.mp3",
+  "preview": "https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3"
+ },
+ "whoosh_1": {
+  "page": "https://freesound.org/people/Kinoton/sounds/427823/",
+  "cc0": true,
+  "title": "Freesound - Whoosh #1 by Kinoton",
+  "status": "ok",
+  "file": "whoosh_1.mp3",
+  "preview": "https://cdn.freesound.org/previews/427/427823_2247456-hq.mp3"
+ },
+ "whoosh_air": {
+  "page": "https://freesound.org/people/qubodup/sounds/60026/",
+  "cc0": true,
+  "title": "Freesound - Swosh swoosh whoosh air sound, free, high quality by qubodup",
+  "status": "ok",
+  "file": "whoosh_air.mp3",
+  "preview": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3"
+ },
+ "whoosh_logo": {
+  "page": "https://freesound.org/people/Kinoton/sounds/369502/",
+  "cc0": true,
+  "title": "Freesound - Deep Whoosh #3 by Kinoton",
+  "status": "ok",
+  "file": "whoosh_logo.mp3",
+  "preview": "https://cdn.freesound.org/previews/369/369502_2247456-hq.mp3"
+ },
+ "ting_metal": {
+  "page": "https://freesound.org/people/GammaGool/sounds/728088/",
+  "cc0": true,
+  "title": "Freesound - Metallic Ting by GammaGool",
+  "status": "ok",
+  "file": "ting_metal.mp3",
+  "preview": "https://cdn.freesound.org/previews/728/728088_8908475-hq.mp3"
+ },
+ "ting_prog": {
+  "page": "https://freesound.org/people/acollier123/sounds/573614/",
+  "cc0": true,
+  "title": "Freesound - Prog Ting C.wav by acollier123",
+  "status": "ok",
+  "file": "ting_prog.mp3",
+  "preview": "https://cdn.freesound.org/previews/573/573614_2076119-hq.mp3"
+ },
+ "hit_big": {
+  "page": "https://freesound.org/people/Rizzard/sounds/559999/",
+  "cc0": true,
+  "title": "Freesound - Big Cinematic Impact by Rizzard",
+  "status": "ok",
+  "file": "hit_big.mp3",
+  "preview": "https://cdn.freesound.org/previews/559/559999_10825267-hq.mp3"
+ },
+ "hit_cine": {
+  "page": "https://freesound.org/people/Rizzard/sounds/559387/",
+  "cc0": true,
+  "title": "Freesound - Cinematic Impact by Rizzard",
+  "status": "ok",
+  "file": "hit_cine.mp3",
+  "preview": "https://cdn.freesound.org/previews/559/559387_10825267-hq.mp3"
+ },
+ "hit_title_layered": {
+  "page": "https://freesound.org/people/Paul368/sounds/264066/",
+  "cc0": true,
+  "title": "Freesound - Title Hits Layered by Paul368",
+  "status": "ok",
+  "file": "hit_title_layered.mp3",
+  "preview": "https://cdn.freesound.org/previews/264/264066_2971294-hq.mp3"
+ },
+ "braam_timpani": {
+  "page": "https://freesound.org/people/XHALE303/sounds/592041/",
+  "cc0": true,
+  "title": "Freesound - BRAAMS and TIMPANI by XHALE303",
+  "status": "ok",
+  "file": "braam_timpani.mp3",
+  "preview": "https://cdn.freesound.org/previews/592/592041_9015615-hq.mp3"
+ },
+ "sub_drop_a": {
+  "page": "https://freesound.org/people/qubodup/sounds/212768/",
+  "cc0": true,
+  "title": "Freesound - Bass Drop by qubodup",
+  "status": "ok",
+  "file": "sub_drop_a.mp3",
+  "preview": "https://cdn.freesound.org/previews/212/212768_71257-hq.mp3"
+ },
+ "sub_drop_b": {
+  "page": "https://freesound.org/people/marc_drcksn/sounds/394285/",
+  "cc0": true,
+  "title": "Freesound - Bass Drop.mp3 by marc_drcksn",
+  "status": "ok",
+  "file": "sub_drop_b.mp3",
+  "preview": "https://cdn.freesound.org/previews/394/394285_7452334-hq.mp3"
+ },
+ "riser_short": {
+  "page": "https://freesound.org/people/Rizzard/sounds/561207/",
+  "cc0": true,
+  "title": "Freesound - Riser by Rizzard",
+  "status": "ok",
+  "file": "riser_short.mp3",
+  "preview": "https://cdn.freesound.org/previews/561/561207_10825267-hq.mp3"
+ },
+ "riser_bright": {
+  "page": "https://freesound.org/people/xkeril/sounds/609765/",
+  "cc0": true,
+  "title": "Freesound - Bright riser by xkeril",
+  "status": "ok",
+  "file": "riser_bright.mp3",
+  "preview": "https://cdn.freesound.org/previews/609/609765_13504080-hq.mp3"
+ },
+ "rev_cymbal_a": {
+  "page": "https://freesound.org/people/rhythmpeople/sounds/165154/",
+  "cc0": true,
+  "title": "Freesound - Rpeople_RevCrash2.wav by rhythmpeople",
+  "status": "ok",
+  "file": "rev_cymbal_a.mp3",
+  "preview": "https://cdn.freesound.org/previews/165/165154_2997898-hq.mp3"
+ },
+ "rev_cymbal_b": {
+  "page": "https://freesound.org/people/burnttoys/sounds/9523/",
+  "cc0": true,
+  "title": "Freesound - cymbal-reversed-glassy-resonance.wav by burnttoys",
+  "status": "ok",
+  "file": "rev_cymbal_b.mp3",
+  "preview": "https://cdn.freesound.org/previews/9/9523_24197-hq.mp3"
+ },
+ "pulse_tension": {
+  "page": "https://freesound.org/people/Trevor.Net/sounds/677185/",
+  "cc0": true,
+  "title": "Freesound - McPulse by Trevor.Net",
+  "status": "ok",
+  "file": "pulse_tension.mp3",
+  "preview": "https://cdn.freesound.org/previews/677/677185_8927056-hq.mp3"
+ },
+ "riser_tension_long": {
+  "page": "https://freesound.org/people/xkeril/sounds/609767/",
+  "cc0": true,
+  "title": "Freesound - Tension riser by xkeril",
+  "status": "ok",
+  "file": "riser_tension_long.mp3",
+  "preview": "https://cdn.freesound.org/previews/609/609767_13504080-hq.mp3"
+ },
+ "piano_stinger": {
+  "page": "https://freesound.org/people/MathewHenry/sounds/636190/",
+  "cc0": true,
+  "title": "Freesound - Piano Stinger 1a by MathewHenry",
+  "status": "ok",
+  "file": "piano_stinger.mp3",
+  "preview": "https://cdn.freesound.org/previews/636/636190_5544184-hq.mp3"
+ },
+ "piano_transition": {
+  "page": "https://freesound.org/people/NenadSimic/sounds/169087/",
+  "cc0": true,
+  "title": "Freesound - Piano Transition [ 1 ] by NenadSimic",
+  "status": "ok",
+  "file": "piano_transition.mp3",
+  "preview": "https://cdn.freesound.org/previews/169/169087_2514850-hq.mp3"
+ },
+ "projector": {
+  "page": "https://freesound.org/people/imagery2/sounds/458569/",
+  "cc0": true,
+  "title": "Freesound - 35mm-film-projector-start.mp3 by imagery2",
+  "status": "ok",
+  "file": "projector.mp3",
+  "preview": "https://cdn.freesound.org/previews/458/458569_887851-hq.mp3"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "about": "Claude Code skills this kit routes to (AGENTS.md section 3). setup/install_skills.py installs them into $CLAUDE_CONFIG_DIR/skills (default ~/.claude/skills): a copy in skills/<name>/ wins; otherwise 'git' skills are cloned from their upstream repo (sparse, one clone per repo); 'private' skills come only with --private (owner's private repo).",
+ "private_repo": "https://github.com/saniroy3311-spec/ai-video-edit-kit-private.git",
+ "skills": {
+  "anatomy": {
+   "group": "motion",
+   "src": "git",
+   "repo": "https://github.com/wheresryan22/anatomy.git",
+   "subdir": "",
+   "license": "MIT"
+  },
+  "bang-motion": {
+   "group": "motion",
+   "src": "git",
+   "repo": "https://github.com/bangtutorial/bang-motion.git",
+   "subdir": "",
+   "license": "MIT"
+  },
+  "claude-shorts": {
+   "group": "edit",
+   "src": "git",
+   "repo": "https://github.com/AgriciDaniel/claude-shorts.git",
+   "subdir": "",
+   "license": "MIT",
+   "load_as": "shorts"
+  },
+  "vox-director": {
+   "group": "motion",
+   "src": "git",
+   "repo": "https://github.com/Alisa0808/vox-director.git",
+   "subdir": "",
+   "license": "MIT"
+  },
+  "unslop": {
+   "group": "motion",
+   "src": "git",
+   "repo": "https://github.com/heydamir/unslop.git",
+   "subdir": "skills/unslop",
+   "license": "CC-BY-4.0"
+  },
+  "sculta": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/wrong-nebula/sculta.git",
+   "subdir": "",
+   "license": "GPL-3.0",
+   "cli": "npm i -g sculta-3d"
+  },
+  "cast": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/AThevon/genjutsu.git",
+   "subdir": "skills/cast",
+   "license": "see upstream"
+  },
+  "ffmpeg": {
+   "group": "tools",
+   "src": "git",
+   "repo": "https://github.com/digitalsamba/claude-code-video-toolkit.git",
+   "subdir": ".claude/skills/ffmpeg",
+   "license": "MIT"
+  },
+  "gsap-core": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/greensock/gsap-skills.git",
+   "subdir": "skills/gsap-core",
+   "license": "MIT"
+  },
+  "gsap-timeline": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/greensock/gsap-skills.git",
+   "subdir": "skills/gsap-timeline",
+   "license": "MIT"
+  },
+  "threejs-fundamentals": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/cloudai-x/threejs-skills.git",
+   "subdir": "skills/threejs-fundamentals",
+   "license": "MIT"
+  },
+  "threejs-animation": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/cloudai-x/threejs-skills.git",
+   "subdir": "skills/threejs-animation",
+   "license": "MIT"
+  },
+  "threejs-lighting": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/cloudai-x/threejs-skills.git",
+   "subdir": "skills/threejs-lighting",
+   "license": "MIT"
+  },
+  "threejs-shaders": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/cloudai-x/threejs-skills.git",
+   "subdir": "skills/threejs-shaders",
+   "license": "MIT"
+  },
+  "threejs-react-three-fiber": {
+   "group": "3d",
+   "src": "git",
+   "repo": "https://github.com/cloudai-x/threejs-skills.git",
+   "subdir": "skills/threejs-react-three-fiber",
+   "license": "MIT"
+  },
+  "remotion-best-practices": {
+   "group": "motion",
+   "src": "git",
+   "repo": "https://github.com/remotion-dev/skills.git",
+   "subdir": "skills/remotion-best-practices",
+   "license": "see upstream"
+  },
+  "video-edit": {
+   "group": "edit",
+   "src": "git",
+   "repo": "https://github.com/calesthio/OpenMontage.git",
+   "subdir": ".claude/skills/video-edit",
+   "license": "AGPL-3.0"
+  },
+  "video-understand": {
+   "group": "edit",
+   "src": "git",
+   "repo": "https://github.com/calesthio/OpenMontage.git",
+   "subdir": ".claude/skills/video-understand",
+   "license": "AGPL-3.0"
+  },
+  "music": {
+   "group": "sound",
+   "src": "git",
+   "repo": "https://github.com/calesthio/OpenMontage.git",
+   "subdir": ".claude/skills/music",
+   "license": "AGPL-3.0"
+  },
+  "openmontage-sound-effects": {
+   "group": "sound",
+   "src": "git",
+   "repo": "https://github.com/calesthio/OpenMontage.git",
+   "subdir": ".claude/skills/sound-effects",
+   "license": "AGPL-3.0",
+   "load_as": "sound-effects"
+  },
+  "ghost-editor": {
+   "group": "edit",
+   "src": "vendored",
+   "license": "MIT"
+  },
+  "vox-explainer": {
+   "group": "motion",
+   "src": "vendored",
+   "license": "MIT"
+  }
+ }
+}
