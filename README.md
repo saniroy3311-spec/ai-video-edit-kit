@@ -106,16 +106,16 @@ Two mics? Add `--mic HOST=host.wav --mic GUEST=guest.wav`. Another language? Add
 
 ```mermaid
 flowchart LR
-    A[🎞️ Raw video] --> B[1 · Understand<br/>transcript + problems]
-    B --> C[2-5 · Plan<br/>story map · cuts · screens]
-    C --> D{👤 You approve<br/>KEEP / CUT words}
-    D --> E[7 · Creative<br/>intro · style · trailer · Shorts]
-    E --> F{👤 You approve<br/>the look}
-    F --> G[9-10 · Build<br/>picture · sound · captions]
-    G --> H{👤 Ready for review}
-    H --> I[11 · Render]
-    I --> J[12 · QA gate<br/>-14 LUFS · TP · black]
-    J --> K[✅ Deliver]
+    A["🎞️ Raw video"] --> B["1 · Understand<br/>transcript + problems"]
+    B --> C["2-5 · Plan<br/>story map · cuts · screens"]
+    C --> D{"👤 You approve<br/>KEEP / CUT words"}
+    D --> E["7 · Creative<br/>intro · style · trailer · Shorts"]
+    E --> F{"👤 You approve<br/>the look"}
+    F --> G["9-10 · Build<br/>picture · sound · captions"]
+    G --> H{"👤 Ready for review"}
+    H --> I["11 · Render"]
+    I --> J["12 · QA gate<br/>-14 LUFS · TP · black"]
+    J --> K["✅ Deliver"]
     style D fill:#FDE7D8,stroke:#EA580C
     style F fill:#FDE7D8,stroke:#EA580C
     style H fill:#FDE7D8,stroke:#EA580C
